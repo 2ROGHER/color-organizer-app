@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "dev:sass": "sass --watch styles:css",
-    "start": "ng serve",
-    "build": "ng build",
+    "dev:sass": "node init && sass --watch styles:css",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
